@@ -1,0 +1,1064 @@
+# TOZBURUN LAB — COMPLETE FIGMA-FIRST SCIENTIFIC WEBSITE DESIGN BRIEF
+
+## YOUR ROLE
+
+Act as an award-winning senior UI/UX designer, scientific art director, design systems architect, Figma specialist, and senior frontend engineer.
+
+Your assignment is to create an exceptionally polished, modern, responsive academic research laboratory website for:
+
+**TOZBURUN LAB (T-LAB)**
+
+Domain: tozburunlab.com
+
+This is a biophotonics and optical research laboratory consisting of graduate researchers and other academic members.
+
+The website must communicate the laboratory's scientific identity and provide an excellent digital experience for students, researchers, prospective graduate students, academic collaborators, and the international scientific community.
+
+The design should feel like a contemporary research institution working at the intersection of experimental optics, photonics, biomedical imaging, and computational science.
+
+It must not feel like:
+- A commercial technology startup
+- A generic university department template
+- A cryptocurrency or AI marketing website
+- A gaming interface
+- An overly decorative science-fiction dashboard
+
+It should feel scientifically rigorous, visually sophisticated, original, functional, and timeless.
+
+---
+
+# 1. FIGMA-FIRST WORKFLOW — CRITICAL
+
+My primary goal is to create and edit the website design in FIGMA.
+
+I am working inside Visual Studio Code using Codex.
+
+First inspect the environment, available project files, available Figma integrations, and available MCP connections.
+
+If a supported Figma MCP integration or Figma API workflow with appropriate permissions is available:
+
+1. Create the design within my authorized Figma environment.
+2. Use actual Figma frames, components, styles, variables, and Auto Layout.
+3. Make the design editable, not a flattened screenshot.
+4. Organize the Figma document into clearly named pages.
+5. Provide a link or reference to the generated Figma design only after it has actually been created.
+
+If direct Figma creation is not available:
+
+1. Do not pretend that a Figma file was created.
+2. Build a high-fidelity responsive website prototype locally.
+3. Use React, TypeScript, and Tailwind CSS.
+4. Make the prototype visually match the intended Figma design.
+5. Build reusable components and a centralized design token system.
+6. Create a Figma handoff document specifying frames, grids, typography, colors, spacing, components, interactions, and responsive behavior.
+7. Prepare assets in Figma-friendly SVG or PNG formats.
+8. Explain how to transfer the design into Figma using available supported tools.
+
+Do not confuse a React implementation with a native editable Figma design.
+
+Create a new isolated project folder called:
+
+`tozburunlab-website`
+
+Do not modify unrelated projects.
+
+---
+
+# 2. BRAND ASSETS AND LOGO HIERARCHY
+
+I will provide five logo files inside:
+
+`assets/logos/`
+
+Expected filenames:
+
+- TLAB_bottomtext-V20250928144726.png
+- navywordandlogo_straight-V20250928144726.png
+- 12-V20250928144726.png
+- Icon_Text300dpi-V20250928144726 (1).png
+- Icon300dpi-V20250928144726.png
+
+Inspect the actual files before making branding decisions.
+
+IMPORTANT BRAND STRUCTURE:
+
+T-LAB is the main laboratory brand.
+
+ClariSurge is a separate research project associated with the laboratory.
+
+Do not confuse the two brands.
+
+Do not use the ClariSurge logo as the primary logo of the laboratory.
+
+Use the T-LAB logo in the main navigation and global site identity.
+
+Use ClariSurge branding inside its project page and project-related sections.
+
+Do not redraw, distort, reinterpret, or replace the official logos.
+
+Preserve their original proportions, lettering, and color relationships.
+
+Choose the most suitable provided T-LAB logo variant for the global header based on legibility and available negative space.
+
+If the original logo has a black or opaque background, inspect its transparency before placing it on light or dark surfaces.
+
+Do not apply an automatic invert filter to the multicolor logo.
+
+Create a dedicated branding asset component that supports approved variants.
+
+---
+
+# 3. VISUAL IDENTITY
+
+## Overall Design Language
+
+The visual direction is:
+
+**Minimal Scientific Futurism + Precision Optics + Editorial Academic Design**
+
+Use a line-based visual language inspired by:
+
+- Light propagation
+- Geometrical optics
+- Optical wavefronts
+- Interference fringes
+- Diffraction patterns
+- Laser trajectories
+- Ray diagrams
+- Holographic reconstruction
+- Photonic systems
+- Optical coherence
+- Scientific instrumentation
+
+Use very thin strokes, precise geometries, transparent overlays, subtle grids, and restrained scientific motion.
+
+The website should be predominantly composed of clean typography, whitespace, delicate lines, real research images, and structured scientific content.
+
+Avoid excessive gradients, solid decorative shapes, heavy boxes, thick borders, generic 3D spheres, neon glow everywhere, and visual clutter.
+
+## Brand Color Palette
+
+Use the following preliminary design tokens:
+
+Primary Navy: #080F3D  
+Secondary Navy: #16234F  
+Soft White: #F6F8FC  
+Pure White: #FFFFFF  
+Optical Cyan: #18C8ED  
+Spectral Violet: #A294F5  
+ClariSurge Coral: #FF907C  
+Muted Text: #65718A  
+Subtle Border: #DDE4EF
+
+These are proposed interface colors inspired by the supplied logos, not verified official brand standards.
+
+T-LAB's navy, white, and multicolor optical motif must influence the global identity.
+
+ClariSurge violet and coral should primarily appear in its dedicated project context.
+
+Do not apply all accent colors simultaneously to every section.
+
+Prefer approximately:
+- 70% neutral light background
+- 20% navy text and dark structural elements
+- 10% carefully controlled accent colors
+
+A dark navy hero variation may be explored, but the overall website should remain academically readable.
+
+## Typography
+
+Use:
+
+- Primary: Inter or a similarly precise, modern sans-serif
+- Display headings: Space Grotesk or an equivalent scientific contemporary typeface
+- Technical metadata: IBM Plex Mono
+
+Avoid overly stylized futuristic fonts.
+
+Typography must remain highly readable for publications, dates, author names, affiliations, and research descriptions.
+
+Recommended desktop typography:
+
+H1: 56–72 px  
+H2: 36–44 px  
+H3: 24–28 px  
+Body: 16–18 px  
+Navigation: 13–15 px  
+Metadata: 12–13 px
+
+Use intentional whitespace and strong visual hierarchy.
+
+---
+
+# 4. DESKTOP GRID AND PAGE STRUCTURE
+
+Design for desktop, tablet, and mobile.
+
+Primary design frame:
+1440 × 900 px.
+
+Also prepare:
+1920 px desktop, 1024 px tablet, 768 px tablet, and 390 px mobile layouts.
+
+Use a flexible 12-column desktop grid.
+
+Suggested desktop content max-width:
+1360 px.
+
+Suggested outer margins:
+48–64 px on desktop.
+
+Suggested default spacing scale:
+4, 8, 12, 16, 24, 32, 48, 64, 96 px.
+
+Desktop homepage:
+
+- Global header across full width
+- Main laboratory introduction on the left
+- News & Announcements rail on the right
+- Research highlights below the hero
+- Selected publications
+- Featured projects
+- People / lab community preview
+- Footer
+
+The right sidebar should occupy approximately 24–27% of the main content area, excluding the gap.
+
+The left content area should occupy the remaining width.
+
+Use a 24–32 px gap.
+
+The layout must feel balanced and spacious.
+
+Do not create a cramped dashboard.
+
+---
+
+# 5. GLOBAL NAVIGATION
+
+Create a persistent, refined top navigation bar containing exactly these seven primary items:
+
+HOME  
+RESEARCH  
+PUBLICATIONS  
+PEOPLE  
+PROJECTS  
+NEWS  
+CONTACT
+
+The T-LAB logo should be aligned to the left.
+
+Navigation should be horizontally aligned to the right or center-right.
+
+Make the header sticky.
+
+Use subtle thin separators and a clean institutional appearance.
+
+Navigation styling:
+
+- No oversized buttons
+- No colorful pill-shaped navigation backgrounds
+- Minimal underline animation for hover
+- Clear active-page indicator
+- Smooth keyboard focus states
+- Appropriate spacing between links
+
+Optional utility items:
+
+- Search icon
+- Theme switcher, only if both themes are fully implemented
+
+Do not add unnecessary navigation options.
+
+On mobile:
+- Replace desktop tabs with an accessible menu
+- Keep the T-LAB logo visible
+- Preserve all seven navigation items
+- Ensure good touch targets and keyboard accessibility
+
+All menu items must navigate to real pages or functional routes.
+
+---
+
+# 6. HOMEPAGE — MAIN COMPOSITION
+
+The homepage is the most important part of the website.
+
+It should make an excellent first impression without sacrificing scientific credibility.
+
+## 6.1 Hero Area
+
+Create a large but efficient hero section.
+
+Suggested small label:
+
+TOZBURUN LAB  
+BIOPHOTONICS RESEARCH GROUP
+
+Suggested headline, explicitly as provisional copy:
+
+"Exploring Light. Advancing Imaging."
+
+Alternative:
+
+"At the Interface of Light and Life."
+
+Do not assume either is the laboratory's official slogan.
+
+Provide a short editable introduction describing the group's interests in biophotonics, optical imaging, and computational approaches.
+
+Do not invent achievements, institutional affiliations, or specific ongoing experiments.
+
+Primary CTA:
+Explore Research
+
+Secondary CTA:
+Meet the Team
+
+Use a refined visual composition with a scientific line-based illustration.
+
+## 6.2 Scientific Hero Visual
+
+Create a custom SVG-based optical visualization that looks like a high-quality diagram from a scientific optics paper, transformed into elegant digital art.
+
+Consider a composition combining:
+
+- Incident optical wavefront
+- Beam propagation lines
+- Wavefront curvature
+- Simplified optical elements
+- Detection plane
+- Reconstructed field
+- Delicate interference contours
+
+Use technically plausible geometry where possible.
+
+Do not create scientific equations or experimental results purely for decoration.
+
+If a visualization is illustrative rather than a real experiment, treat it as a conceptual graphic.
+
+Keep most strokes approximately 0.75–1.5 px.
+
+Use navy as the primary stroke color, with occasional cyan and violet accents.
+
+Avoid a dense wireframe or generic particle-field effect.
+
+The graphic must not compete with the headline.
+
+Subtle SVG animation is allowed, such as:
+- Gradual optical wavefront movement
+- A beam tracing along a path
+- Soft appearance of interference contours
+
+Animations should be gentle and respect `prefers-reduced-motion`.
+
+---
+
+# 7. NEWS & ANNOUNCEMENTS — RIGHT SIDEBAR
+
+This is a mandatory feature.
+
+Place a visually distinct yet subtle news panel on the RIGHT SIDE of the homepage's primary content region.
+
+Width:
+Approximately 24–27% of the available desktop content area.
+
+The panel should feel integrated into the page, not like a separate application dashboard.
+
+Heading:
+
+NEWS & ANNOUNCEMENTS
+
+Add a small optional line-based announcement or signal icon.
+
+## Content Hierarchy
+
+Priority 1:
+Upcoming events
+
+Priority 2:
+Important active announcements
+
+Priority 3:
+Recent laboratory news
+
+Priority 4:
+Archived items, accessible via the full News page
+
+Upcoming events MUST appear above historical news.
+
+Sort upcoming events in ascending chronological order, nearest event first.
+
+For news articles, sort by publication date descending.
+
+Use appropriate event metadata:
+
+- Event title
+- Date
+- Time
+- Location or online status
+- Category
+- Short summary
+- Detail link
+
+An event can optionally include a registration URL.
+
+Do not invent event dates or research announcements.
+
+Use clearly labeled demonstration content until real data is supplied.
+
+## Sidebar Design
+
+Use:
+
+- Thin horizontal dividers
+- Small date labels
+- Compact event entries
+- Restrained typography
+- Minimal visual icons
+- One carefully controlled accent for upcoming events
+
+Avoid large cards inside the sidebar.
+
+Example conceptual structure:
+
+NEWS & ANNOUNCEMENTS
+────────────────────
+
+UPCOMING EVENTS
+
+[DATE]
+Event Title
+Location · Details
+
+────────────────────
+
+ANNOUNCEMENTS
+
+Announcement Title
+Short Description
+
+────────────────────
+
+LATEST FROM THE LAB
+
+Research Update
+Publication Update
+
+────────────────────
+
+View all news →
+
+The sidebar may be sticky on larger desktop screens, but only within its relevant parent layout and without hiding content beneath the global header.
+
+Provide internal scroll behavior only if necessary.
+
+Do not trap page scrolling.
+
+On tablet and mobile, move the news area below the hero introduction and above lower-priority homepage sections.
+
+---
+
+# 8. RESEARCH PAGE
+
+Route: /research
+
+Purpose:
+Communicate the laboratory's scientific focus clearly to an international academic audience.
+
+Include:
+
+- Introductory research statement
+- Research area overview
+- Individual research topic sections
+- Supporting scientific figures
+- Related publications
+- Related projects
+
+Possible research topics to use as provisional categories:
+
+- Biophotonics
+- Optical Imaging
+- Digital Holography
+- Computational Imaging
+- Optical Instrumentation
+
+Treat these as proposed categories until actual research descriptions are approved.
+
+Research sections should use:
+
+- Fine line separators
+- Large scientific images where supplied
+- Clear technical summaries
+- Controlled asymmetric editorial layouts
+- Minimal decoration
+
+Each research area should have its own detail route or section.
+
+Create visual relationships between research topics, publications, and projects.
+
+Do not fabricate experiment images or imply conceptual illustrations are real experimental measurements.
+
+---
+
+# 9. PUBLICATIONS PAGE
+
+Route: /publications
+
+This page must feel like a well-organized scientific bibliography.
+
+Design for scalability to dozens or hundreds of publications.
+
+Include:
+
+- Page title
+- Introductory description
+- Year filtering
+- Search
+- Publication type filtering
+- Chronological publication listing
+
+Possible publication types:
+
+- Journal Articles
+- Conference Papers
+- Reviews
+- Preprints
+
+Each publication entry should support:
+
+- Full title
+- Authors
+- Journal or conference
+- Publication year
+- DOI
+- External publication URL
+- Open-access status when verified
+- Related project or research topic
+
+Do not generate fake publications or fake DOI identifiers.
+
+Use editable placeholder records when necessary.
+
+Design entries as elegant citation rows rather than oversized marketing cards.
+
+Use clear typography and subtle horizontal rules.
+
+Ensure long titles and author lists wrap correctly.
+
+Optional actions:
+- Open DOI
+- View publication
+- Copy citation
+
+Only show actions that actually work.
+
+---
+
+# 10. PEOPLE PAGE
+
+Route: /people
+
+The laboratory includes graduate researchers.
+
+Design the page to feel welcoming, credible, and collaborative.
+
+Possible groups:
+
+- Principal Investigator
+- Graduate Researchers
+- Research Staff, if applicable
+- Alumni
+
+Do not invent member names, titles, degrees, or biographies.
+
+Use supplied data only.
+
+Each member profile should support:
+
+- Name
+- Academic role
+- Photograph
+- Research interests
+- Education, if provided
+- Email, if approved for publication
+- ORCID
+- Google Scholar
+- Personal research page
+
+Provide a detailed profile view for individual members.
+
+Use a clean responsive grid, subtle line dividers, and professional portrait presentation.
+
+Avoid oversized corporate employee cards.
+
+Make graduate students visually important rather than treating them as a secondary group.
+
+---
+
+# 11. PROJECTS PAGE
+
+Route: /projects
+
+Create a project overview and individual project detail layouts.
+
+Projects must be connected to the laboratory's scientific research.
+
+One known project is:
+
+**ClariSurge**
+
+Use the supplied ClariSurge logo for this project.
+
+Create a featured ClariSurge project presentation that respects its own visual identity:
+
+- Lavender / periwinkle
+- Coral
+- Optical or scientific motif
+
+The ClariSurge identity should complement the T-LAB site without taking over its global branding.
+
+ClariSurge project detail page should support:
+
+- Project overview
+- Research motivation
+- Scientific objectives
+- Methodology
+- Research team
+- Related images
+- Publications
+- Milestones
+- Project updates
+
+Do not invent ClariSurge's specific technical objectives or results.
+
+Use labeled editable placeholders for missing information.
+
+Project cards must link to functional detail pages.
+
+Design the system so additional projects can easily be added.
+
+---
+
+# 12. NEWS PAGE
+
+Route: /news
+
+This is different from the compact homepage news sidebar.
+
+Create a full News & Events hub.
+
+Content types:
+
+- Upcoming Events
+- Announcements
+- Lab News
+- Research Highlights
+- Publication Updates
+
+Offer clearly designed filters.
+
+Upcoming events should appear first in the default view.
+
+Recent historical updates should appear below.
+
+Use date-based visual organization.
+
+Support event detail pages.
+
+Each event record should have:
+
+id  
+title  
+summary  
+description  
+category  
+startDateTime  
+endDateTime  
+timezone  
+location  
+registrationUrl  
+status  
+publishedAt
+
+Store dates as structured date values.
+
+Define predictable behavior for event ordering.
+
+A future event must not appear as a past event.
+
+Events that have already ended should automatically move out of Upcoming Events.
+
+Handle ongoing events using end time.
+
+Use timezone-aware comparisons.
+
+For events without valid dates, do not assign a fabricated upcoming date.
+
+Show such entries as drafts or undated announcements.
+
+If no upcoming events exist, show a clean empty state:
+
+"No upcoming events announced."
+
+Do not invent a demonstration event and present it as real.
+
+---
+
+# 13. CONTACT PAGE
+
+Route: /contact
+
+Create an academic contact page.
+
+Provide sections for:
+
+- Laboratory contact information
+- Institutional affiliation
+- Physical laboratory address
+- Email
+- Collaboration inquiries
+- Prospective student inquiries
+
+Only include confirmed factual information.
+
+Do not infer a street address from the domain.
+
+A location map may be added when a verified address is supplied.
+
+If a contact form is included, design clear validation and success/error states.
+
+Do not claim email delivery unless the form has a real backend integration.
+
+Avoid displaying placeholder contact information as real laboratory data.
+
+---
+
+# 14. FIGMA DESIGN SYSTEM
+
+If direct Figma editing is possible, create these Figma pages:
+
+01 — Brand & Foundations  
+02 — Design Tokens  
+03 — Components  
+04 — Desktop Homepage  
+05 — Desktop Inner Pages  
+06 — Tablet Layouts  
+07 — Mobile Layouts  
+08 — Interaction States  
+09 — Developer Handoff
+
+Use editable components wherever possible.
+
+Create reusable Figma components for:
+
+- Header
+- Navigation links
+- Footer
+- Section headings
+- Buttons
+- Research previews
+- Publication rows
+- Team profiles
+- Project previews
+- News entries
+- Event items
+- Filter controls
+- Search fields
+- Date labels
+- Scientific line artwork
+- Empty states
+- Loading states
+
+Define component variants for:
+
+- Default
+- Hover
+- Active
+- Focus
+- Disabled
+- Loading, where relevant
+
+Create color styles and text styles or variables.
+
+Use Auto Layout for all suitable components.
+
+Use constraints and responsive properties.
+
+Avoid flattening entire pages into images.
+
+Keep official logo assets separate from UI components.
+
+---
+
+# 15. SCIENTIFIC VISUAL LANGUAGE
+
+Develop a reusable SVG visual language based on precision optics.
+
+Possible design elements:
+
+1. Concentric optical wavefronts
+2. Thin propagating rays
+3. Simplified interferometer geometries
+4. Diffraction-like line contours
+5. Holographic reconstruction planes
+6. Subtle scientific coordinate systems
+7. Optical beam intersections
+
+The visual vocabulary must stay consistent across pages.
+
+Use these illustrations as section-specific accents rather than repeating the same pattern everywhere.
+
+Keep scientific artwork subordinate to the actual research content.
+
+Whenever possible, prefer authentic laboratory images and real research figures once provided.
+
+Never create fake microscope measurements and present them as genuine data.
+
+---
+
+# 16. INTERACTIONS AND MOTION
+
+Create polished but restrained interactions.
+
+Examples:
+
+- Navigation underline animation
+- Smooth section anchor transitions
+- Subtle research image reveal
+- Minimal hover movement
+- Scientific line drawing animations
+- Search and filter transitions
+- Sidebar event expansion where appropriate
+- Mobile navigation transitions
+
+Recommended durations:
+150–350 ms for normal UI transitions.
+
+Do not use distracting background animations or continuously flashing elements.
+
+Respect reduced-motion system preferences.
+
+Maintain full keyboard accessibility.
+
+---
+
+# 17. RESPONSIVE REQUIREMENTS
+
+Desktop:
+Full top navigation and right-hand News & Announcements rail.
+
+Tablet:
+Navigation adapts gracefully; use a narrower grid or reposition the announcement section when space becomes insufficient.
+
+Mobile:
+Single-column structure.
+
+Suggested order:
+
+1. Header
+2. Hero title
+3. Introduction
+4. Research CTA
+5. Scientific hero graphic
+6. Upcoming events
+7. Announcements
+8. Research highlights
+9. Publications
+10. Projects
+11. People
+12. Footer
+
+Never allow horizontal overflow.
+
+Ensure publication titles, affiliations, and long technical terminology wrap appropriately.
+
+Touch targets should be comfortable on mobile.
+
+---
+
+# 18. ACCESSIBILITY AND PERFORMANCE
+
+Meet WCAG 2.2 AA where applicable.
+
+Provide:
+
+- Semantic headings
+- Accessible navigation
+- Visible keyboard focus
+- Appropriate contrast ratios
+- Meaningful alt text
+- Proper labels for controls
+- Responsive images
+- Reduced-motion support
+
+Optimize real images and avoid unnecessarily heavy animations.
+
+Minimize layout shifts.
+
+Use modern web performance practices.
+
+SEO metadata should be editable.
+
+Include correct Open Graph support.
+
+Generate structured data for scholarly publications and events only when real, validated metadata is available.
+
+---
+
+# 19. CONTENT MANAGEMENT ARCHITECTURE
+
+The website will be maintained by academic researchers.
+
+Therefore, content editing must be straightforward.
+
+Create a content architecture that separates site content from presentation.
+
+Recommended collections:
+
+researchAreas  
+publications  
+people  
+projects  
+news  
+events  
+announcements  
+siteSettings
+
+Use structured sample data in development.
+
+Clearly mark all fictional demonstration records.
+
+Never publish fictional scientific achievements.
+
+Allow future integration with a headless CMS such as Sanity, Decap CMS, or another suitable system without requiring a complete redesign.
+
+Do not assume a CMS is already installed.
+
+---
+
+# 20. IMPLEMENTATION IF FIGMA INTEGRATION IS NOT AVAILABLE
+
+Build the prototype using:
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router
+- Lucide icons
+- Custom SVG illustrations
+
+Use lightweight animation methods where appropriate.
+
+Do not install unnecessary dependencies.
+
+Create a maintainable source structure:
+
+src/
+  assets/
+  components/
+    layout/
+    navigation/
+    news/
+    research/
+    publications/
+    people/
+    projects/
+    visuals/
+  pages/
+  data/
+  styles/
+  types/
+  utils/
+
+Use typed content records.
+
+Create responsive and accessible reusable components.
+
+All seven primary navigation routes must render.
+
+All buttons and links must have meaningful behavior.
+
+Do not add fake interactive features that do nothing.
+
+Implement the date-sorting logic and news hierarchy, not just their appearance.
+
+Use a centralized set of design tokens.
+
+Provide a local development preview.
+
+---
+
+# 21. DELIVERABLES
+
+Deliver:
+
+A. Brand interpretation based on the uploaded logos
+
+B. Complete visual design direction
+
+C. Color palette and typography system
+
+D. Homepage layout with right-side News & Announcements rail
+
+E. Seven complete page designs
+
+F. ClariSurge project detail page design
+
+G. Responsive desktop, tablet, and mobile variants
+
+H. Reusable component library
+
+I. Functional local prototype when direct Figma creation is unavailable
+
+J. Figma handoff documentation and reusable vector assets
+
+K. Instructions for editing and updating future research content
+
+Do not stop after producing the homepage.
+
+Do not produce only a moodboard.
+
+Do not produce only a static screenshot.
+
+The outcome must be a coherent, professionally designed multi-page academic website system.
+
+---
+
+# 22. QUALITY REVIEW
+
+Before finishing, review the design critically.
+
+Ask:
+
+- Does this look like a prestigious contemporary biophotonics laboratory?
+- Is the T-LAB logo clearly the primary brand?
+- Is ClariSurge presented correctly as a project?
+- Can graduate students and researchers find information quickly?
+- Is the main navigation clear?
+- Is the right-side news panel balanced with the hero?
+- Do upcoming events appear first?
+- Are publications readable and searchable?
+- Does the design look scientific without becoming decorative science fiction?
+- Is the site accessible on mobile?
+- Are all components and page layouts visually consistent?
+- Are scientific claims and identities based on real provided content?
+
+Improve anything that falls short.
+
+---
+
+# 23. FINAL ART DIRECTION
+
+The desired result is:
+
+"A visually refined biophotonics research website that combines the precision of optical science, the credibility of an academic laboratory, and the elegance of contemporary digital design."
+
+Use restrained sophistication.
+
+Make it memorable through typography, light, mathematical geometry, whitespace, and careful interaction.
+
+The website should feel technologically advanced without looking artificial or overdesigned.
+
+Start by inspecting the supplied logos and preparing the design foundations, then implement the complete website system.

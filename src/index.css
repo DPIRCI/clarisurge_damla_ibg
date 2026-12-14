@@ -1,0 +1,375 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-navy-primary: #080F3D;
+  --color-navy-secondary: #16234F;
+  --color-soft-white: #FAFBFD;
+  --color-pure-white: #FFFFFF;
+  --color-photonic-purple: #7C3AED;
+  --color-photonic-purple-ink: #5B35D5;
+  --color-soft-lavender: #A294F5;
+  --color-laser-orange: #F97316;
+  --color-laser-orange-ink: #C2410C;
+  --color-optical-cyan: #18C8ED;
+  --color-optical-cyan-ink: #0889A6;
+  --color-clarisurge-coral: #FF907C;
+  --color-clarisurge-coral-ink: #D45843;
+  --color-muted-text: #4B556B;
+  --color-subtle-border: #E3E6F0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #080F3D;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #6D4AE8;
+    outline-offset: 2px;
+  }
+}
+
+.optical-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(91, 53, 213, 0.038) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(91, 53, 213, 0.038) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Predominantly white & airy Photonic Aurora canvas */
+.site-canvas-bg {
+  background-color: #FFFFFF;
+  background-image:
+    radial-gradient(ellipse 70% 42% at 14% 0%, rgba(124, 58, 237, 0.055) 0%, transparent 68%),
+    radial-gradient(ellipse 58% 36% at 88% 2%, rgba(249, 115, 22, 0.05) 0%, transparent 70%),
+    linear-gradient(180deg, #FFFFFF 0%, #FAFBFD 55%, #F8F7FC 100%);
+}
+
+/* Luminous photonic purple -> lavender -> laser orange architectural hairline */
+.hairline-spectrum {
+  background: linear-gradient(90deg, #080F3D 0%, #6D4AE8 38%, #A294F5 66%, #F97316 100%);
+}
+
+.surface-hero-band {
+  background-color: #FFFFFF;
+  background-image:
+    radial-gradient(ellipse 65% 58% at 85% 14%, rgba(249, 115, 22, 0.09) 0%, transparent 56%),
+    radial-gradient(ellipse 62% 56% at 16% 24%, rgba(124, 58, 237, 0.095) 0%, transparent 58%),
+    radial-gradient(ellipse 50% 45% at 54% 88%, rgba(162, 148, 245, 0.08) 0%, transparent 60%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(251, 250, 254, 0.94) 68%, rgba(255, 255, 255, 0.98) 100%);
+}
+
+.section-pearl-band {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(250, 249, 254, 0.88) 55%, rgba(255, 255, 255, 0.95) 100%);
+}
+
+/* Frosted glassmorphism surface */
+.surface-glass,
+.surface-editorial {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88) 0%, rgba(251, 250, 254, 0.82) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(227, 230, 240, 0.95);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 1px 3px rgba(8, 15, 61, 0.03),
+    0 16px 38px -24px rgba(91, 53, 213, 0.16);
+}
+
+.surface-glass-interactive,
+.surface-editorial-interactive {
+  position: relative;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.9) 0%, rgba(250, 249, 254, 0.84) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(227, 230, 240, 0.95);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    0 1px 3px rgba(8, 15, 61, 0.03),
+    0 16px 38px -24px rgba(91, 53, 213, 0.15);
+  transition:
+    border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.surface-glass-interactive:hover,
+.surface-editorial-interactive:hover {
+  border-color: rgba(124, 58, 237, 0.42);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.98),
+    0 0 0 1px rgba(249, 115, 22, 0.12),
+    0 22px 44px -20px rgba(109, 74, 232, 0.24),
+    0 10px 24px -16px rgba(249, 115, 22, 0.14);
+  transform: translateY(-2px);
+}
+
+/* Luminous tinted glass panel for featured blocks (PI, Sidebar, Ongoing Grants, Application Calls) */
+.surface-featured-light {
+  background-color: rgba(255, 255, 255, 0.86);
+  background-image:
+    radial-gradient(circle at 92% 10%, rgba(249, 115, 22, 0.08) 0%, transparent 46%),
+    radial-gradient(circle at 8% 90%, rgba(124, 58, 237, 0.085) 0%, transparent 48%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.94) 0%, rgba(249, 247, 254, 0.9) 56%, rgba(255, 249, 245, 0.88) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(162, 148, 245, 0.3);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 18px 40px -24px rgba(91, 53, 213, 0.18);
+}
+
+/* Deep obsidian-aurora card solely for CLARISURGE flagship showcase */
+.surface-obsidian {
+  background-color: #0B0E26;
+  background-image:
+    radial-gradient(circle at 88% 14%, rgba(249, 115, 22, 0.19) 0%, transparent 46%),
+    radial-gradient(circle at 14% 86%, rgba(162, 148, 245, 0.24) 0%, transparent 48%),
+    linear-gradient(135deg, #080F3D 0%, #121238 52%, #1D153E 100%);
+  border: 1px solid rgba(162, 148, 245, 0.3);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 24px 52px -24px rgba(17, 14, 56, 0.65);
+}
+
+/* Display typography gradients (high AA contrast on white) */
+.text-gradient-brand {
+  background: linear-gradient(125deg, #080F3D 0%, #3E2A9E 55%, #7C3AED 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-aurora {
+  background: linear-gradient(115deg, #5B35D5 0%, #8B5CF6 48%, #EA580C 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Photonic Aurora buttons */
+.btn-primary-luxury {
+  background: linear-gradient(135deg, #080F3D 0%, #34218C 54%, #6D4AE8 100%);
+  color: #FFFFFF;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 10px 24px -10px rgba(91, 53, 213, 0.55);
+  transition: filter 170ms ease, box-shadow 200ms ease, transform 180ms ease;
+}
+
+.btn-primary-luxury:hover {
+  filter: brightness(1.08);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 12px 28px -8px rgba(124, 58, 237, 0.5),
+    0 6px 16px -8px rgba(249, 115, 22, 0.28);
+  transform: translateY(-1px);
+}
+
+.btn-secondary-luxury {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(248, 247, 252, 0.88) 100%);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid #DDE0EE;
+  color: #080F3D;
+  box-shadow: 0 2px 6px rgba(8, 15, 61, 0.04);
+  transition: border-color 180ms ease, box-shadow 180ms ease, color 180ms ease;
+}
+
+.btn-secondary-luxury:hover {
+  border-color: rgba(124, 58, 237, 0.48);
+  color: #5B35D5;
+  box-shadow: 0 8px 20px -10px rgba(124, 58, 237, 0.28);
+}
+
+.btn-clarisurge-luxury {
+  background: linear-gradient(135deg, #C4B7FC 0%, #A294F5 52%, #FF907C 100%);
+  color: #080F3D;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 10px 26px -10px rgba(162, 148, 245, 0.55);
+  transition: filter 170ms ease, box-shadow 190ms ease;
+}
+
+.btn-clarisurge-luxury:hover {
+  filter: brightness(1.05);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.58),
+    0 14px 30px -8px rgba(249, 115, 22, 0.35);
+}
+
+.divider-spectrum {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(109, 74, 232, 0.45) 0%, rgba(162, 148, 245, 0.38) 38%, rgba(249, 115, 22, 0.3) 68%, rgba(227, 230, 240, 0.8) 100%);
+}
+
+/* Soft blur-based transition bridge between hero and sections */
+.aurora-blur-bridge {
+  position: relative;
+  height: 2.5rem;
+  margin-top: -1.25rem;
+  margin-bottom: -1.25rem;
+  pointer-events: none;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.aurora-blur-bridge::before {
+  content: "";
+  position: absolute;
+  inset: 0 8%;
+  background: radial-gradient(
+    ellipse at 50% 50%,
+    rgba(124, 58, 237, 0.14) 0%,
+    rgba(249, 115, 22, 0.09) 45%,
+    transparent 76%
+  );
+  filter: blur(18px);
+}
+
+/* Smooth fade + subtle upward + de-blur scroll reveal */
+.scroll-reveal-base {
+  transition:
+    opacity 620ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 620ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 620ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform, filter;
+}
+
+.scroll-reveal-hidden {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  filter: blur(4px);
+}
+
+.scroll-reveal-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  filter: blur(0);
+}
+
+@keyframes wavefront-pulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translateX(0px);
+  }
+  50% {
+    opacity: 0.85;
+    transform: translateX(4px);
+  }
+}
+
+@keyframes beam-trace {
+  0% {
+    stroke-dashoffset: 180;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes aurora-drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translate3d(12px, -8px, 0) scale(1.03);
+    opacity: 1;
+  }
+}
+
+.animate-wavefront {
+  animation: wavefront-pulse 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-beam-trace {
+  stroke-dasharray: 6 6;
+  animation: beam-trace 14s linear infinite;
+}
+
+.animate-aurora-drift {
+  animation: aurora-drift 16s ease-in-out infinite;
+}
+
+/* Lab Group Hero Photograph Overlay & Optical Wavefront Classes */
+.lab-hero-gradient {
+  background: linear-gradient(
+    to top,
+    rgba(5, 10, 35, 0.94) 0%,
+    rgba(8, 15, 61, 0.68) 36%,
+    rgba(8, 15, 61, 0) 76%
+  );
+}
+
+.lab-hero-accent-line {
+  background: linear-gradient(90deg, #18C8ED 0%, #7C3AED 100%);
+}
+
+@keyframes lab-hero-fade-up {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes lab-hero-wave-drift {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    opacity: 0.65;
+    transform: translate3d(-4px, -2px, 0);
+  }
+}
+
+.lab-hero-enter {
+  animation: lab-hero-fade-up 680ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.lab-hero-wave {
+  animation: lab-hero-wave-drift 9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-wavefront,
+  .animate-beam-trace,
+  .animate-aurora-drift,
+  .lab-hero-enter,
+  .lab-hero-wave {
+    animation: none !important;
+  }
+  .surface-glass-interactive:hover,
+  .surface-editorial-interactive:hover,
+  .btn-primary-luxury:hover {
+    transform: none;
+  }
+  .scroll-reveal-base,
+  .scroll-reveal-hidden,
+  .scroll-reveal-visible {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    transition: none !important;
+  }
+}

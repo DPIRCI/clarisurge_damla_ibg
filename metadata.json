@@ -1,0 +1,6 @@
+{
+  "name": "Tozburun Lab — Biophotonics & Optical Imaging Research Group",
+  "description": "Academic research laboratory led by Prof. Serhat Tozburun at İzmir Biomedicine and Genome Center (İBG) and Dokuz Eylül University, advancing biophotonics, optical coherence tomography, digital holography, and non-thermal endoscopic therapies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

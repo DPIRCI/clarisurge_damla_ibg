@@ -1,0 +1,27 @@
+node_modules/
+build/
+dist/
+coverage/
+server.js
+.DS_Store
+*.log
+
+# Environment & credentials
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.crt
+*secret*
+credentials*.json
+
+# Runtime CMS persistence & AI Studio / Claude local workspace state
+.data/
+.aistudio/
+.claude/
+.vscode/
+
+
