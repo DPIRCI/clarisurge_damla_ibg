@@ -13,14 +13,25 @@ export const OpticalSchematicSvg: React.FC<OpticalSchematicSvgProps> = ({type, t
     return (
       <figure className="surface-glass rounded-2xl overflow-hidden">
         <div className="optical-grid-bg p-5 flex items-center justify-center">
-          <img
-            src="/assets/aistudio/endoscopic-biophotonics-ablation-figure.png"
-            alt={t(
+          <a
+            href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=fenS-CMAAAAJ&sortby=pubdate&citation_for_view=fenS-CMAAAAJ:BqipwSGYUEgC"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={t(
+              'Open the related Google Scholar citation',
+              'İlgili Google Scholar atıf sayfasını aç'
+            )}
+            className="block w-full cursor-pointer"
+          >
+            <img
+              src="/assets/aistudio/endoscopic-biophotonics-ablation-figure.png"
+              alt={t(
               'Endoscopic cap, thermal ablation profile, and gastrointestinal mucosal histology figure',
               'Endoskopik başlık, termal ablasyon profili ve gastrointestinal mukoza histolojisi görseli'
             )}
-            className="w-full h-auto max-h-[420px] object-contain"
-          />
+              className="w-full h-auto max-h-[420px] object-contain"
+            />
+          </a>
         </div>
         <figcaption className="px-4 py-2.5 border-t border-[#E3E6F0] bg-white/85 text-[11px] font-mono text-[#4B556B]">
           {t('Endoscopic Biophotonics & Non-Thermal Ablation', 'Endoskopik Biyofotonik ve Termal Olmayan Ablasyon')}
@@ -33,14 +44,25 @@ export const OpticalSchematicSvg: React.FC<OpticalSchematicSvgProps> = ({type, t
     return (
       <figure className="surface-glass rounded-2xl overflow-hidden">
         <div className="optical-grid-bg p-5 flex items-center justify-center">
-          <img
-            src="/assets/aistudio/digital-holographic-phase-microscopy-figure.png"
-            alt={t(
+          <a
+            href="https://opg.optica.org/ol/fulltext.cfm?uri=ol-50-24-7436"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={t(
+              'Open the related Optica Letters article',
+              'İlgili Optica Letters makalesini aç'
+            )}
+            className="block w-full cursor-pointer"
+          >
+            <img
+              src="/assets/aistudio/digital-holographic-phase-microscopy-figure.png"
+              alt={t(
               'Digital holographic recording, FrFT filtering, and complex-field reconstruction figure',
               'Dijital holografik kayıt, FrFT filtreleme ve kompleks alan rekonstrüksiyonu görseli'
             )}
-            className="w-full h-auto max-h-[420px] object-contain"
-          />
+              className="w-full h-auto max-h-[420px] object-contain"
+            />
+          </a>
         </div>
         <figcaption className="px-4 py-2.5 border-t border-[#E3E6F0] bg-white/85 text-[11px] font-mono text-[#4B556B]">
           {t('Digital Holographic & Quantitative Phase Microscopy', 'Dijital Holografik ve Kantitatif Faz Mikroskopisi')}
@@ -53,14 +75,22 @@ export const OpticalSchematicSvg: React.FC<OpticalSchematicSvgProps> = ({type, t
     return (
       <figure className="surface-glass rounded-2xl overflow-hidden">
         <div className="optical-grid-bg p-5 flex items-center justify-center">
-          <img
-            src="/assets/aistudio/ai-driven-optical-imaging.jpg"
-            alt={t(
+          <a
+            href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=fenS-CMAAAAJ&sortby=pubdate&citation_for_view=fenS-CMAAAAJ:ldfaerwXgEUC"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open the related Google Scholar citation"
+            className="block w-full cursor-pointer"
+          >
+            <img
+              src="/assets/aistudio/ai-driven-optical-imaging.jpg"
+              alt={t(
               'AI-driven optical imaging workflow from sub-scanning to high-quality image generation',
               'Alt taramadan yüksek kaliteli görüntü üretimine yapay zekâ destekli optik görüntüleme iş akışı'
             )}
-            className="w-full h-auto max-h-[420px] object-contain"
-          />
+              className="w-full h-auto max-h-[420px] object-contain"
+            />
+          </a>
         </div>
         <figcaption className="px-4 py-2.5 border-t border-[#E3E6F0] bg-white/85 text-[11px] font-mono text-[#4B556B]">
           {t('Computational & AI-Driven Optical Imaging', 'Hesaplamalı ve Yapay Zekâ Destekli Optik Görüntüleme')}
@@ -73,8 +103,15 @@ export const OpticalSchematicSvg: React.FC<OpticalSchematicSvgProps> = ({type, t
     return (
       <figure className="surface-glass rounded-2xl overflow-hidden">
         <div className="optical-grid-bg p-5 flex items-center justify-center">
-          <video
-            src="/assets/aistudio/optical-coherence-tomography-swept-source-laser.mp4"
+          <a
+            href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=fenS-CMAAAAJ&citation_for_view=fenS-CMAAAAJ:UebtZRa9Y70C"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open the related Google Scholar citation"
+            className="block w-full cursor-pointer"
+          >
+            <video
+              src="/assets/aistudio/optical-coherence-tomography-swept-source-laser.mp4"
             className="w-full h-auto max-h-[420px] object-contain rounded-lg"
             controls
             autoPlay
@@ -86,7 +123,8 @@ export const OpticalSchematicSvg: React.FC<OpticalSchematicSvgProps> = ({type, t
               'Optical coherence tomography and swept-source laser visualization',
               'Optik koherens tomografisi ve süpürmeli kaynak lazer görselleştirmesi'
             )}
-          />
+            />
+          </a>
         </div>
         <figcaption className="px-4 py-2.5 border-t border-[#E3E6F0] bg-white/85 text-[11px] font-mono text-[#4B556B]">
           {t('Optical Coherence Tomography & Swept-Source Lasers', 'Optik Koherens Tomografi ve Süpürmeli Kaynak Lazerler')}
@@ -99,20 +137,31 @@ export const OpticalSchematicSvg: React.FC<OpticalSchematicSvgProps> = ({type, t
     return (
       <figure className="surface-glass rounded-2xl overflow-hidden">
         <div className="optical-grid-bg p-5 flex items-center justify-center">
-          <video
-            src="/assets/aistudio/laser-tissue-optical-nerve-stimulation.mp4"
-            className="w-full h-auto max-h-[420px] object-contain rounded-lg"
-            controls
-            autoPlay
-            loop
-            muted
-            playsInline
-            preload="metadata"
+          <a
+            href="https://www.youtube.com/watch?v=qpodyPDQSBs"
+            target="_blank"
+            rel="noopener noreferrer"
             aria-label={t(
-              'Laser-tissue interactions and optical nerve stimulation visualization',
-              'Lazer-doku etkileşimleri ve optik sinir uyarımı görselleştirmesi'
+              'Open the related YouTube video',
+              'İlgili YouTube videosunu aç'
             )}
-          />
+            className="block w-full cursor-pointer"
+          >
+            <video
+              src="/assets/aistudio/laser-tissue-optical-nerve-stimulation.mp4"
+              className="w-full h-auto max-h-[420px] object-contain rounded-lg"
+              controls
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="metadata"
+              aria-label={t(
+                'Laser-tissue interactions and optical nerve stimulation visualization',
+                'Lazer-doku etkileşimleri ve optik sinir uyarımı görselleştirmesi'
+              )}
+            />
+          </a>
         </div>
         <figcaption className="px-4 py-2.5 border-t border-[#E3E6F0] bg-white/85 text-[11px] font-mono text-[#4B556B]">
           {t('Laser-Tissue Interactions & Optical Nerve Stimulation', 'Lazer-Doku Etkileşimleri ve Optik Sinir Uyarımı')}
