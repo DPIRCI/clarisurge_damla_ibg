@@ -6,6 +6,35 @@ interface OpticalSchematicSvgProps {
   title: string;
 }
 
+interface ImageSourceCaptionProps {
+  title: string;
+  sourceUrl: string;
+  mediaType?: 'Figure' | 'Video';
+}
+
+const ImageSourceCaption: React.FC<ImageSourceCaptionProps> = ({title, sourceUrl, mediaType = 'Figure'}) => {
+  const {t} = useLanguage();
+
+  return (
+    <figcaption className="px-4 py-3 border-t border-[#E3E6F0] bg-white/85 space-y-1.5">
+      <p className="text-[10px] font-mono leading-relaxed text-[#4B556B]">{title}</p>
+      <p className="text-[10px] font-mono leading-relaxed text-[#64748B]">
+        <span className="font-semibold text-[#4B556B]">{t('Source:', 'Kaynak:')} </span>
+        Tozburun Lab. (n.d.). <em>{title}</em> [{mediaType}].{' '}
+        <a
+          href={sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline decoration-[#A294F5] underline-offset-2 hover:text-[#5B35D5]"
+        >
+          {t('Open source', 'Kaynak sayfasını aç')}
+        </a>
+        .
+      </p>
+    </figcaption>
+  );
+};
+
 export const OpticalSchematicSvg: React.FC<OpticalSchematicSvgProps> = ({type, title}) => {
   const {t} = useLanguage();
 
@@ -33,9 +62,10 @@ export const OpticalSchematicSvg: React.FC<OpticalSchematicSvgProps> = ({type, t
             />
           </a>
         </div>
-        <figcaption className="px-4 py-2.5 border-t border-[#E3E6F0] bg-white/85 text-[11px] font-mono text-[#4B556B]">
-          {t('Endoscopic Biophotonics & Non-Thermal Ablation', 'Endoskopik Biyofotonik ve Termal Olmayan Ablasyon')}
-        </figcaption>
+        <ImageSourceCaption
+          title={t('Endoscopic Biophotonics & Non-Thermal Ablation', 'Endoskopik Biyofotonik ve Termal Olmayan Ablasyon')}
+          sourceUrl="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=fenS-CMAAAAJ&sortby=pubdate&citation_for_view=fenS-CMAAAJ:BqipwSGYUEgC"
+        />
       </figure>
     );
   }
@@ -64,9 +94,10 @@ export const OpticalSchematicSvg: React.FC<OpticalSchematicSvgProps> = ({type, t
             />
           </a>
         </div>
-        <figcaption className="px-4 py-2.5 border-t border-[#E3E6F0] bg-white/85 text-[11px] font-mono text-[#4B556B]">
-          {t('Digital Holographic & Quantitative Phase Microscopy', 'Dijital Holografik ve Kantitatif Faz Mikroskopisi')}
-        </figcaption>
+        <ImageSourceCaption
+          title={t('Digital Holographic & Quantitative Phase Microscopy', 'Dijital Holografik ve Kantitatif Faz Mikroskopisi')}
+          sourceUrl="https://opg.optica.org/ol/fulltext.cfm?uri=ol-50-24-7436"
+        />
       </figure>
     );
   }
@@ -92,9 +123,10 @@ export const OpticalSchematicSvg: React.FC<OpticalSchematicSvgProps> = ({type, t
             />
           </a>
         </div>
-        <figcaption className="px-4 py-2.5 border-t border-[#E3E6F0] bg-white/85 text-[11px] font-mono text-[#4B556B]">
-          {t('Computational & AI-Driven Optical Imaging', 'Hesaplamalı ve Yapay Zekâ Destekli Optik Görüntüleme')}
-        </figcaption>
+        <ImageSourceCaption
+          title={t('Computational & AI-Driven Optical Imaging', 'Hesaplamalı ve Yapay Zekâ Destekli Optik Görüntüleme')}
+          sourceUrl="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=fenS-CMAAAAJ&sortby=pubdate&citation_for_view=fenS-CMAAAJ:ldfaerwXgEUC"
+        />
       </figure>
     );
   }
@@ -126,9 +158,11 @@ export const OpticalSchematicSvg: React.FC<OpticalSchematicSvgProps> = ({type, t
             />
           </a>
         </div>
-        <figcaption className="px-4 py-2.5 border-t border-[#E3E6F0] bg-white/85 text-[11px] font-mono text-[#4B556B]">
-          {t('Optical Coherence Tomography & Swept-Source Lasers', 'Optik Koherens Tomografi ve Süpürmeli Kaynak Lazerler')}
-        </figcaption>
+        <ImageSourceCaption
+          title={t('Optical Coherence Tomography & Swept-Source Lasers', 'Optik Koherens Tomografi ve Süpürmeli Kaynak Lazerler')}
+          sourceUrl="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=fenS-CMAAAAJ&citation_for_view=fenS-CMAAAJ:UebtZRa9Y70C"
+          mediaType="Video"
+        />
       </figure>
     );
   }
@@ -163,9 +197,11 @@ export const OpticalSchematicSvg: React.FC<OpticalSchematicSvgProps> = ({type, t
             />
           </a>
         </div>
-        <figcaption className="px-4 py-2.5 border-t border-[#E3E6F0] bg-white/85 text-[11px] font-mono text-[#4B556B]">
-          {t('Laser-Tissue Interactions & Optical Nerve Stimulation', 'Lazer-Doku Etkileşimleri ve Optik Sinir Uyarımı')}
-        </figcaption>
+        <ImageSourceCaption
+          title={t('Laser-Tissue Interactions & Optical Nerve Stimulation', 'Lazer-Doku Etkileşimleri ve Optik Sinir Uyarımı')}
+          sourceUrl="https://www.youtube.com/watch?v=qpodyPDQSBs"
+          mediaType="Video"
+        />
       </figure>
     );
   }
